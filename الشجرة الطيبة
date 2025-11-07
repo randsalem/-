@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الشجرة الطيبة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>مكتبة الشجرة الطيبة</h1>
+    <p>طالبة: رند سالم | تحت إشراف: الأستاذة تهاني الشجعاني</p>
+    <h2>الكتب/الموضوعات</h2>
+    <ul>
+      <li><a href="book1.html">مفهوم البحث العلمي</a></li>
+      <li><a href="book2.html">خطوات إعداد البحث العلمي</a></li>
+      <li><a href="book3.html">مصادر المعلومات</a></li>
+      <li><a href="book4.html">كيفية تقييم المصادر</a></li>
+      <li><a href="book5.html">نصائح لاستخدام المكتبة الإلكترونية</a></li>
+    </ul>
+  </div>
+</body>
+</html>
